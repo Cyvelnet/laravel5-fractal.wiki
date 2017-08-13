@@ -1,5 +1,3 @@
-# Transformable Trait
-
 With the assists of artisan command `php artisan make:transformer UserTransformer -m User`, it makes data serialization and transformation a breeze but writing `Fractal::item($data, new DataTransformer)` and `Fractal::collection($data, new DataTransformer)` is become a pain as application growm and now a new Transformable Trait is here to join the fun.
 
 
