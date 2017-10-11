@@ -12,6 +12,9 @@ public class UserController extends Controller
 // it should goes to the base Controller class, but for demostration purpose lets have it here
 use \Cyvelnet\Laravel5Fractal\Traits\Transformable;
 
+    // override default serialize in class scope
+    // protected $serializer =  \Acme\My\CustomSerialize::class;
+
     protected $transformer = UserTransformer::class;
 
     public function index(){
